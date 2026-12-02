@@ -1,21 +1,21 @@
 {
-  "asOf": "2026-12-01T09:57:09Z",
+  "asOf": "2026-12-02T12:04:12Z",
   "quotes": {
     "SPY": {
-      "price": 732.9200,
-      "tradingDay": "2026-11-30"
+      "price": 739.0500,
+      "tradingDay": "2026-12-01"
     },
     "VTI": {
-      "price": 361.0800,
-      "tradingDay": "2026-11-30"
+      "price": 364.4200,
+      "tradingDay": "2026-12-01"
     },
     "AAPL": {
-      "price": 354.0000,
-      "tradingDay": "2026-11-30"
+      "price": 351.1900,
+      "tradingDay": "2026-12-01"
     },
     "MSFT": {
-      "price": 487.2000,
-      "tradingDay": "2026-11-30"
+      "price": 475.4600,
+      "tradingDay": "2026-12-01"
     }
   }
 }
